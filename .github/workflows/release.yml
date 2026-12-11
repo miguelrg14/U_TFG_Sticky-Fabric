@@ -83,6 +83,8 @@ jobs:
           GAME_CI_DOCKER_SHM_SIZE: 2g
         with:
           projectPath: Sticky-Fabric
+          # Unity 6000.7+ editor images are only published under image version 4 (the actions default to 3).
+          containerRegistryImageVersion: 4
           targetPlatform: ${{ matrix.targetPlatform }}
           buildName: StickyFabric
           cliVersion: v0.1.77

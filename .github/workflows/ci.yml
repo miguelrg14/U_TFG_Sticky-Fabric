@@ -100,6 +100,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           projectPath: Sticky-Fabric
+          # Unity 6000.7+ editor images are only published under image version 4 (the actions default to 3).
+          containerRegistryImageVersion: 4
           testMode: all
           artifactsPath: build/unity-test-results
           githubToken: ${{ secrets.GITHUB_TOKEN }}
@@ -159,6 +161,8 @@ jobs:
           GAME_CI_DOCKER_SHM_SIZE: 2g
         with:
           projectPath: Sticky-Fabric
+          # Unity 6000.7+ editor images are only published under image version 4 (the actions default to 3).
+          containerRegistryImageVersion: 4
           targetPlatform: WebGL
           buildName: StickyFabric
           cliVersion: v0.1.77
@@ -234,6 +238,8 @@ jobs:
           GAME_CI_DOCKER_SHM_SIZE: 2g
         with:
           projectPath: Sticky-Fabric
+          # Unity 6000.7+ editor images are only published under image version 4 (the actions default to 3).
+          containerRegistryImageVersion: 4
           targetPlatform: ${{ matrix.target }}
           buildName: StickyFabric
           cliVersion: v0.1.77

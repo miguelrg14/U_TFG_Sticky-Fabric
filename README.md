@@ -1,7 +1,7 @@
 # Sticky Fabric — chewing-gum mesh deformation in Unity
 
-[![CI](https://github.com/miguelrg14/U_TFG_Sticky-Fabric-Unity/actions/workflows/ci.yml/badge.svg)](https://github.com/miguelrg14/U_TFG_Sticky-Fabric-Unity/actions/workflows/ci.yml)
-![Unity](https://img.shields.io/badge/Unity-6000.6-black?logo=unity)
+[![CI](https://github.com/miguelrg14/U_TFG_Sticky-Fabric/actions/workflows/ci.yml/badge.svg)](https://github.com/miguelrg14/U_TFG_Sticky-Fabric/actions/workflows/ci.yml)
+![Unity](https://img.shields.io/badge/Unity-6000.7-black?logo=unity)
 ![C#](https://img.shields.io/badge/C%23-9.0-512BD4?logo=csharp)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
@@ -15,7 +15,7 @@ This is my Bachelor's thesis (*Trabajo de Fin de Grado*) for the Video Game Desi
 
 ![Sticky fabric deforming around a moving capsule in Unity](docs/images/unity-deformation.jpg)
 
-> **Play it in the browser:** https://miguelrg14.github.io/U_TFG_Sticky-Fabric-Unity/ *(published by CI once the Unity license secrets are configured, see [CI](#continuous-integration))*
+> **Play it in the browser:** https://miguelrg14.github.io/U_TFG_Sticky-Fabric/ *(published by CI once the Unity license secrets are configured, see [CI](#continuous-integration))*
 
 ## Contents
 
@@ -58,7 +58,7 @@ The chart below comes from the headless simulation. A sphere sits in a 961-verte
 
 ## Running it
 
-**Requirements:** Unity **6000.6.8f1** (Unity 6) with the Universal Render Pipeline. The thesis was originally developed with 2022.3.11f1.
+**Requirements:** Unity **6000.7.0f1** (Unity 6) with the Universal Render Pipeline. The thesis was originally developed with 2022.3.11f1.
 
 1. Clone the repository and open the `Sticky-Fabric` folder from Unity Hub.
 2. Open `Assets/StickyFabric/Demo/Scenes/StickyFabricDemo.unity` and press Play.
